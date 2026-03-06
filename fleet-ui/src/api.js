@@ -1,5 +1,5 @@
 import axios from "axios";
 
 export default axios.create({
-  baseURL: "http://localhost:3000/api/vehicles"
+  baseURL: "http://13.51.13.173:3000/api/vehicles"
 });
